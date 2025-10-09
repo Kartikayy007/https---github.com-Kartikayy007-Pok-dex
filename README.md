@@ -76,15 +76,7 @@ Your Happiness: GUARANTEED
 ---
 
 ## SCREENSHOTS
-
-<div align="center">
-
-### Home Screen - Grid of Dreams
-![alt text](<Screenshot 2025-09-19 at 3.02.54 PM.png>)
-
-
-### Detail Screen - Information Overload (Good Kind!)
-![alt text](<Screenshot 2025-09-19 at 3.02.30 PM.png>)
+![alt text](<Screenshot 2025-09-19 at 3.02.30 PM.png>) | ![alt text](<Screenshot 2025-09-19 at 3.02.54 PM.png>)
 
 ---
 
